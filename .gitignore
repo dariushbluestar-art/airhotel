@@ -1,0 +1,16 @@
+# فایل محیطی
+.env
+
+# خروجی‌های ساخت Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# فایل‌های مربوط به IDE و سیستم‌عامل
+.idea/
+.vscode/
+*.suo
+*.user
+*.DS_Store
